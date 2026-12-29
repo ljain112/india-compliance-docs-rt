@@ -191,6 +191,12 @@ If you [changed the address on a submitted invoice](#a-submitted-invoice-has-the
 
 **Fix:** if you export under an <Term>LUT</Term>, clear the tax template and delete the GST rows. If you pay IGST and claim a refund, tick **Is Export With Payment of GST**.
 
+### A supply to SEZ not for authorised operations must be with payment of GST
+
+**Why:** **SEZ Supply Not for Authorised Operations** is ticked, but **Is Export With Payment of GST** is not. This happens when you import the invoice or make it through the API.
+
+**Fix:** tick **Is Export With Payment of GST** and add the IGST rows. If the sale is for the authorised operations of the unit, clear **SEZ Supply Not for Authorised Operations**. See [Sell to an SEZ unit not for its authorised operations](../configuration/exports_and_sez#sell-to-an-sez-unit-not-for-its-authorised-operations).
+
 ### Booked reverse charge is not equal to applied tax amount
 
 **Why:** under reverse charge, the GST that you add and the GST that you deduct need to be equal. They are different when the item tax template has your GST accounts but not your reverse charge accounts. For example, one side is at 5% and the other side is at 18%.
