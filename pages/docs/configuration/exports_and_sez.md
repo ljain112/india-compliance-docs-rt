@@ -99,7 +99,7 @@ Resilient Tech bills Tarangini Analytics Pvt Ltd, an SEZ unit in GIFT City, Gand
 A sale to an SEZ unit is zero-rated only if it is for the authorised operations of the unit. Any other sale to the unit is taxable. You cannot make it under an LUT, and you cannot claim a refund of its IGST. It is still an inter-State sale, so it gets IGST.
 <small>Source: [Section 16(1)(b) of the IGST Act, in force from 1 October 2023, Notification 27/2023-Central Tax](https://gstcouncil.gov.in/sites/default/files/2024-05/gst-ct-27-2023.pdf)</small>
 
-If the **GST Category** of the invoice is **SEZ**, open the **Details** tab and tick **SEZ Supply Not for Authorised Operations**. India Compliance then ticks **Is Export With Payment of GST** and adds IGST. It hides **Is Export With Payment of GST**, because this sale always has IGST.
+If the **GST Category** of the invoice is **SEZ**, open the **Details** tab and tick **SEZ Supply Not for Authorised Operations**. India Compliance then ticks **Is Export With Payment of GST** and adds IGST. You cannot clear **Is Export With Payment of GST** while this tick is on, because this sale always has IGST. If you clear **SEZ Supply Not for Authorised Operations**, you can choose with or without payment again.
 
 You can tick it on a Quotation, Sales Order, Delivery Note or Sales Invoice. The tick carries to the documents that you make from it, and to a credit note.
 
