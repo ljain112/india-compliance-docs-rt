@@ -193,9 +193,9 @@ If you [changed the address on a submitted invoice](#a-submitted-invoice-has-the
 
 ### A supply to SEZ not for authorised operations must be with payment of GST
 
-**Why:** **SEZ Supply Not for Authorised Operations** is ticked, but **Is Export With Payment of GST** is not. This happens when you import the invoice or make it through the API.
+**Why:** you imported the invoice or made it through the API, with **SEZ Supply Not for Authorised Operations** ticked and **Is Export With Payment of GST** not ticked.
 
-**Fix:** tick **Is Export With Payment of GST** and add the IGST rows. If the sale is for the authorised operations of the unit, clear **SEZ Supply Not for Authorised Operations**. See [Sell to an SEZ unit not for its authorised operations](../configuration/exports_and_sez#sell-to-an-sez-unit-not-for-its-authorised-operations).
+**Fix:** correct the import file or the API request. If the sale is not for the authorised operations of the unit, set **Is Export With Payment of GST** to 1 and add the IGST rows. If it is, set **SEZ Supply Not for Authorised Operations** to 0. See [Sell to an SEZ unit not for its authorised operations](../configuration/exports_and_sez#sell-to-an-sez-unit-not-for-its-authorised-operations).
 
 ### Booked reverse charge is not equal to applied tax amount
 

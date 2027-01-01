@@ -70,7 +70,7 @@ If only some of your companies need e-Invoices, tick **Apply e-Invoice for Selec
 
 If you buy under reverse charge from a supplier with no GSTIN, see [e-Invoice for reverse charge self-invoices](./generating_e_invoice#e-invoice-for-reverse-charge-self-invoices).
 
-If you sell to SEZ units, **e-Invoice SEZWPA / SEZWPNA Applicable From** sets when the e-Invoice uses the new SEZ categories. See [e-Invoice of an export or an SEZ sale](../configuration/exports_and_sez#e-invoice).
+If you sell to an SEZ unit with IGST, **e-Invoice SEZWPA / SEZWPNA Applicable From** sets the date of the new categories. See [e-Invoice of an export or an SEZ sale](../configuration/exports_and_sez#e-invoice).
 
 ### Nil-rated, exempt and non-GST items {#nil-exempt-and-non-gst-items}
 
