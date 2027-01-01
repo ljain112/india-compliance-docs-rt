@@ -35,9 +35,9 @@ If the menu has no **Generate**, click **e-Invoice > Applicability Status**. It 
 
 ### Generate e-Invoices in bulk
 
-To generate the e-Invoices of many submitted invoices together, select them in the **Sales Invoice** list, or select your reverse charge self-invoices in the **Purchase Invoice** list. Then click **Actions > Enqueue Bulk e-Invoice Generation**. India Compliance generates the e-Invoices in the background.
+In the **Sales Invoice** list, select the submitted invoices that have no e-Invoice. Then click **Actions > Enqueue Bulk e-Invoice Generation**. India Compliance generates the e-Invoices in the background.
 
-If a selected invoice does not need an e-Invoice, its e-Invoice status becomes **Not Applicable**.
+For [reverse charge self-invoices](#e-invoice-for-reverse-charge-self-invoices), do the same in the **Purchase Invoice** list.
 
 ### If the e-Waybill came first {#e-waybill-first}
 

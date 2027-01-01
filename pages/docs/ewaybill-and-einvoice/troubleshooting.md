@@ -46,9 +46,8 @@ Codes on this page: [1017](#_1017-incorrect-user-id-user-does-not-exists), [1018
 **Fix:**
 
 1. Ask your server administrator to turn on the scheduler, and to check that the site is not in maintenance mode.
-2. In the **Sales Invoice** list, select the invoices that have no e-Invoice.
+2. In the **Sales Invoice** list, select the invoices that have no e-Invoice. If they are reverse charge self-invoices, use the **Purchase Invoice** list.
 3. Click **Actions > Enqueue Bulk e-Invoice Generation**.
-4. If you have reverse charge self-invoices with no e-Invoice, do steps 2 and 3 in the **Purchase Invoice** list too.
 
 ### Error establishing connection to GSP.
 
